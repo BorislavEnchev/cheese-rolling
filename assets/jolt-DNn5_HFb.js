@@ -1,0 +1,1 @@
+var e=new URL(`jolt-sT236L95.wasm`,import.meta.url).href;export{e as default};
