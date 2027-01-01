@@ -13,11 +13,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#9dbbdc">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e8a33d'/><circle cx='11' cy='12' r='3' fill='%23b8741c'/><circle cx='20' cy='19' r='4' fill='%23b8741c'/></svg>">
-  <script type="module" crossorigin src="./assets/index-DiOOlEAC.js"></script>
+  <script type="module" crossorigin src="./assets/index-CXEEKCms.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/world-nB9kWHMd.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-DVGy2Y_0.js">
   <link rel="modulepreload" crossorigin href="./assets/tuning-DBOvZ10V.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-C0vKOInc.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-DttY5NcC.css">
 </head>
 <body class="loading">
 <p id="load">Climbing the hill…</p>
@@ -26,26 +26,32 @@
   <div id="tags"></div>
   <div id="rank"><b>–</b> <span></span></div><div id="clock">0.0</div><div id="meet"></div><div id="speed"><b>0</b> mph</div>
   <div id="track"></div><div id="cause"></div><div id="arrow"></div>
+  <div id="coach" role="status" hidden><b></b><span></span></div>
 </div>
 <section id="card">
   <h1>An afternoon on the hill</h1><p id="msg">Loading the hill…</p>
   <p id="spot" hidden></p>
   <table id="table"></table>
   <dl id="keys" hidden>
-    <dt>↑ <span>W</span></dt><dd><b>Faster.</b> Hold it in a fall to stay in a ball, quickest on steep ground.</dd>
-    <dt>↓ <span>S</span></dt><dd><b>Safer.</b> Heels in.</dd>
-    <dt>← → <span>A D</span></dt><dd><b>Steer.</b></dd>
-    <dt><span class="press">Space</span><span class="tap">↷</span></dt><dd><b>Hop</b> bumps and people. Again in the air: dive into a roll.</dd>
-    <dt class="up">← ↓ →</dt><dd class="up"><b>Get up:</b> reach for the side you are falling to, or ↓ if you go head over heels. The arm or legs to use light up.</dd>
+    <dt><b class="not-pad">↑ <span>W</span></b><b class="by-pad">RT</b></dt><dd><b>Faster.</b> Hold it in a fall to stay in a ball, quickest on steep ground.</dd>
+    <dt><b class="not-pad">↓ <span>S</span></b><b class="by-pad">LT</b></dt><dd><b>Safer.</b> Heels in.</dd>
+    <dt><b class="not-pad">← → <span>A D</span></b><b class="by-pad">Stick</b></dt><dd><b>Steer.</b></dd>
+    <dt><b class="by-keys">Space</b><b class="by-touch">↷</b><b class="by-pad">A</b></dt><dd><b>Hop</b> bumps and people. Again in the air: dive into a roll.</dd>
+    <dt class="up"><b class="not-pad">← ↓ →</b><b class="by-pad">← LT →</b></dt><dd class="up"><b>Get up:</b> reach for the side you are falling to, or <span class="not-pad">↓</span><span class="by-pad">LT</span> if you go head over heels. The arm or legs to use light up.</dd>
   </dl>
   <div id="act"></div>
-  <p id="foot" hidden><kbd>R</kbd> restart &nbsp; <kbd>V</kbd> replay &nbsp; <kbd>P</kbd> practice alone &nbsp; <kbd>M</kbd> sound<span id="works"> &nbsp; <kbd>T</kbd> tuning</span></p>
+  <p id="foot" hidden><span class="by-pad"><kbd>Start</kbd> pause, practice and sound</span><span class="not-pad"><kbd>Esc</kbd> pause &nbsp; <kbd>R</kbd> restart &nbsp; <kbd>V</kbd> replay &nbsp; <kbd>P</kbd> practice alone &nbsp; <kbd>M</kbd> sound<span id="works"> &nbsp; <kbd>T</kbd> tuning</span></span></p>
 </section>
 <div id="bar" hidden>
   <button id="play" aria-label="Pause">❚❚</button>
   <div id="scrub"><div id="rail"><div id="fill"></div><div id="marks"></div></div></div>
   <button id="slow">Slow</button><button id="lens">TV cameras</button><button id="follow">You</button><button id="leave" class="main">Done</button>
 </div>
+<div id="corner">
+  <button id="noise" aria-label="Sound"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path class="loud" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="silent" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+  <button id="stop" aria-label="Pause"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg></button>
+</div>
+<div id="menu" hidden><section role="dialog" aria-modal="true" aria-labelledby="menu-title"><h2 id="menu-title">Paused</h2><div></div></section></div>
 <div id="share" hidden><section role="dialog" aria-label="Send this race to a friend">
   <canvas id="card-picture" width="1200" height="630"></canvas>
   <label for="name">Your name, so they know whose ghost it is</label><input id="name" maxlength="18" autocomplete="nickname" spellcheck="false">
